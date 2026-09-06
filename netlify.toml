@@ -1,0 +1,23 @@
+[build]
+  publish = "."
+
+[[redirects]]
+  from = "/gardening/*"
+  to = "/irrigation-systems/"
+  status = 301
+
+[[redirects]]
+  from = "/irrigation/*"
+  to = "/irrigation-systems/"
+  status = 301
+
+[[redirects]]
+  from = "/irrigation-repairs/*"
+  to = "/irrigation-repairs-servicing/"
+  status = 301
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"

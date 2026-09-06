@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://foxgardens.co.uk/sitemap.xml
